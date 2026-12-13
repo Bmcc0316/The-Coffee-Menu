@@ -1,3 +1,13 @@
 # Test Plan
 
 , Test ID , Test Scenario , Input , Expected Output , Pass/Fail ,
+
+Test Case 01 -> Order a valid menu item -> 1 -> Prints "Success! Added Espresso to your order." and adds $3.25 to total.
+
+Test Case 02 -> View order when empty -> 4 (at start) -> Prints "Your order is currently empty." without crashing.
+
+Test Case 03 -> View order with items -> 1, then 2, then 4 -> Prints "Current Order: Espresso, Latte, empty = Total: $7.00".
+
+Test Case 04 -> Edge Case: Non-numeric input -> abc or @ -> Prints "Invalid input. Please enter a number between 1 and 5." and re-prompts without throwing an exception.
+
+Test Case 05 -> Edge Case: Out-of-range number -> 9 or -1 -> Prints "Invalid input. Please enter a number between 1 and 5." and re-prompts.
