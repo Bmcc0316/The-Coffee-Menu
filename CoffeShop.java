@@ -13,3 +13,12 @@ public class CoffeeShop {
         System.out.println("5. Checkout & Exit");
     }
 
+ public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        List<String> order = new ArrayList<>();
+        double total = 0.0;
+
+        while (true) {
+            displayMenu();
+            System.out.print("Select an option (1-5): ");
+            String choice = scanner.nextLine().trim();
